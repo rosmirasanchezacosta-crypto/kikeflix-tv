@@ -179,7 +179,7 @@ export const CANAL_CONFIG: CanalConfig = {
             { titulo: "El cofre de la Muerte (2006)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/2.EL%20COFRE%20DEL%20HOMBRE%20MUERTO%20%282006%29%20%E2%9C%94.ia.mp4", dur: 9039 },
             { titulo: "Los Juegos del Hambre (2012)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/LOS%20JUEGOS%20DEL%20HAMBRE%201%20%282012%29%20%E2%9C%94.ia.mp4", dur: 8551 },
             { titulo: "El fugitivo (1993)", url: "https://archive.org/download/the-fugitive-1993_202409/THE%20FUGITIVE%20%20%281993%29.ia.mp4", dur: 7817 },
-            { titulo: "Lethal Weapon (1987)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/Ver%20Arma%20Letal%201%20%281987%29%20Online%20-%20Cuevana%203%20Peliculas%20Online.mp4", dur: 6577 },
+            { titulo: "Lethal Weapon (1987)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/Ver%20Arma%20Letal%201%20%281987%29%20Online%20-%20Cuevana%203%20Peliculas%20Online.ia.mp4", dur: 6577 },
             { titulo: "Blade (1998)", url: "https://archive.org/download/blade-1-cazador-de-vampiros-1998-espanol-latino-full-screen/Blade%201%20Cazador%20de%20Vampiros%20%281998%29%20Espa%C3%B1ol%20Latino%20Full%20Screen.mp4", dur: 7213 },
             { titulo: "Back to the Future Part II (1989)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/REGRESO%20AL%20FUTURO%20II%20%20%281989%29%20%E2%9C%94.mp4", dur: 6479 }
           ]
