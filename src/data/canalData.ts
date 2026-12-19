@@ -74,10 +74,10 @@ export const CANAL_CONFIG: CanalConfig = {
             { titulo: "Las Brujas (1990)", url: "https://archive.org/download/peliculas-1990/Ver%20La%20Maldici%C3%B3n%20de%20las%20Brujas%20%281990%29%20Online%20Latino%20HD%20-.mp4", dur: 5495 },
             { titulo: "HD Pequeña tienda de los horrores (1986)", url: "https://pomf2.lain.la/f/rdlzyocn.mp4", dur: 6192 },
             { titulo: "Aliens: El regreso (1986)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/4.ALIENS%20EL%20REGRESO%20%281986%29%20%E2%9C%94.ia.mp4", dur: 9267 },
-            { titulo: "Poltergeist (1982)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/POLTERGEIST%201%20%281982%29%20%E2%9C%94.mp4", dur: 6868 },
+            { titulo: "Poltergeist (1982)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/POLTERGEIST%201%20%281982%29%20%E2%9C%94.ia.mp4", dur: 6868 },
             { titulo: "A Nightmare on Elm Street (1984)", url: "https://archive.org/download/cesser-16-liga-de-la-justicia-720p/%40cesser16%20Pesadilla%20en%20la%20calle%20del%20infierno%20%281984%29%201080p.mp4", dur: 5474 },
-            { titulo: "Friday the 13th (1980)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/%E2%9C%A0%2001.-%20VIERNES%2013%20%281980%29.mp4", dur: 5630 },
-            { titulo: "Saw I (2004)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/01.-%20SAW%20%282004%29.mp4", dur: 5931 }
+            { titulo: "Friday the 13th (1980)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/%E2%9C%A0%2001.-%20VIERNES%2013%20%281980%29.ia.mp4", dur: 5630 },
+            { titulo: "Saw I (2004)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/01.-%20SAW%20%282004%29.ia.mp4", dur: 5931 }
           ]
         },
         {
@@ -92,9 +92,9 @@ export const CANAL_CONFIG: CanalConfig = {
             { titulo: "Ace Ventura: Pet Detective (1994)", url: "https://archive.org/download/ace-ventura_202403/Ace%20Ventura%201%20-%20Un%20Detective%20Diferente%20%281994%29.ia.mp4", dur: 5161 },
             { titulo: "Mi pobre angelito 2 (1992)", url: "https://archive.org/download/4-mi-pobre-angelito-2-1992/4%20Mi%20Pobre%20Angelito%202%20%281992%29.mp4", dur: 7201 },
             { titulo: "Hombres de negro (1997)", url: "https://archive.org/download/men-in-black-1997_202409/MEN%20IN%20BLACK%20%20%281997%29.mp4", dur: 5878 },
-            { titulo: "Pitch Perfect (2012)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/DANDO%20LA%20NOTA%20%282012%29%20%E2%9C%94.mp4", dur: 6727 },
+            { titulo: "Pitch Perfect (2012)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/DANDO%20LA%20NOTA%20%282012%29%20%E2%9C%94.ia.mp4", dur: 6727 },
             { titulo: "The Hangover (2009)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/RESAC%C3%93N%201%20%282009%29%20%E2%9C%94.ia.mp4", dur: 5986 },
-            { titulo: "Scary Movie (2000)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/SCARY%20MOVIE%201%20%282000%29%20%E2%9C%94.mp4", dur: 5088 }
+            { titulo: "Scary Movie (2000)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/SCARY%20MOVIE%201%20%282000%29%20%E2%9C%94.ia.mp4", dur: 5088 }
           ]
         },
         {
