@@ -36,7 +36,7 @@ export const CANAL_CONFIG: CanalConfig = {
   tzOffsetHoras: -5, // UTC-5 (Colombia / Perú / Ecuador / Panamá / Valledupar)
   comerciales: {
     activar: true,
-    cadaClips: 2,
+    cadaClips: 1,
     lista: [
       {
         titulo: "From Proximamente",
