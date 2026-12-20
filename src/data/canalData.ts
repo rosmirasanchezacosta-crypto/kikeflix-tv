@@ -189,12 +189,12 @@ export const CANAL_CONFIG: CanalConfig = {
           desde: 19,
           hasta: 24,
           clips: [
-            { titulo: "Troya (2004)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/2004-troya/%282004%29%20Troya.mp4", dur: 9766 },
-            { titulo: "The Matrix (1999)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/%E2%9C%A0%201.-%20MATRIX%20%281999%29%20%E2%9C%94.mp4", dur: 7846 },
-            { titulo: "RoboCop (1987)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/peli8_202402/RoboCop%201987.mp4", dur: 6195 },
-            { titulo: "Comando (1985)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/commando-1985/COMMANDO%20%20%281985%29%20.ia.mp4", dur: 5416 },
+            { titulo: "Troya (2004)", url: "https://archive.org/download/2004-troya/%282004%29%20Troya.mp4", dur: 9766 },
+            { titulo: "The Matrix (1999)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/%E2%9C%A0%201.-%20MATRIX%20%281999%29%20%E2%9C%94.mp4", dur: 7846 },
+            { titulo: "RoboCop (1987)", url: "https://archive.org/download/peli8_202402/RoboCop%201987.mp4", dur: 6195 },
+            { titulo: "Comando (1985)", url: "https://archive.org/download/commando-1985/COMMANDO%20%20%281985%29%20.ia.mp4", dur: 5416 },
             { titulo: "Jurassic Park (1993)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/1.PARQUE%20JUR%C3%81SICO%20%281993%29%20%E2%9C%94.ia.mp4", dur: 7282 },
-            { titulo: "El Padrino Parte II (1974)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/EL%20PADRINO%202%20%281974%29%20%E2%9C%94.ia.mp4", dur: 12126 }
+            { titulo: "El Padrino Parte II (1974)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/EL%20PADRINO%202%20%281974%29%20%E2%9C%94.ia.mp4", dur: 12126 }
           ]
         }
       ]
