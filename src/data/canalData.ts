@@ -153,7 +153,7 @@ export const CANAL_CONFIG: CanalConfig = {
             { titulo: "Las Brujas (1990)", url: "https://archive.org/download/peliculas-1990/Ver%20La%20Maldici%C3%B3n%20de%20las%20Brujas%20%281990%29%20Online%20Latino%20HD%20-.mp4", dur: 5495 },
             { titulo: "Poltergeist (2015)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/POLTERGEIST%20%282015%29%20%E2%9C%94.ia.mp4", dur: 6054 },
             { titulo: "Friday the 13th Part VI: Jason Lives (1986)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/%E2%9C%A0%2006.-%20VIERNES%2013%2006%20Jason%20vive%20%281986%29.ia.mp4", dur: 5230 },
-            { titulo: "Saw III (2006)", url: "https://rosmirasanchezacosta-crypto.github.io/reproductor-canales-m3u8/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/03.-%20SAW%203%20%282006%29.ia.mp4", dur: 6235 }
+            { titulo: "Saw III (2006)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/03.-%20SAW%203%20%282006%29.ia.mp4", dur: 6235 }
           ]
         },
         {
@@ -161,12 +161,12 @@ export const CANAL_CONFIG: CanalConfig = {
           desde: 6,
           hasta: 12,
           clips: [
-            { titulo: "Una pareja explosiva (1998)", url: "https://rosmirasanchezacosta-crypto.github.io/reproductor-canales-m3u8/?video=https://archive.org/download/peli8_202402/Rush%20Hour%201998.mp4", dur: 5867 },
+            { titulo: "Una pareja explosiva (1998)", url: "https://archive.org/download/peli8_202402/Rush%20Hour%201998.mp4", dur: 5867 },
             { titulo: "The Hangover (2009)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/RESAC%C3%93N%201%20%282009%29%20%E2%9C%94.ia.mp4", dur: 5986 },
-            { titulo: "La máscara (1994)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/la-mascara-1994-brrip-720p-x-264-catala-english-per-hal-9000-mecanoscrit.cat/La_mascara_1994_BRrip_720p_x264_catala_english_per_HAL9000_Mecanoscrit.cat_.mp4", dur: 5824 },
-            { titulo: "Solo en casa (1990)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/peliculas-1990/Ver%20MI%20Pobre%20Angelito%201%20%281990%29%20Online%20Latino%20HD%20-.mp4", dur: 6174 },
-            { titulo: "Ace Ventura: Un Detective Diferente (1994)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/ace-ventura_202403/Ace%20Ventura%201%20-%20Un%20Detective%20Diferente%20%281994%29.ia.mp4", dur: 5161 },
-            { titulo: "Tigre Y Dragón (2000)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/tigre-y-dragon-dvdrip-spanish/Tigre%20Y%20Dragon%5BDVDRIP%5D%5BSpanish%5D.mp4", dur: 6912 }
+            { titulo: "La máscara (1994)", url: "https://archive.org/download/la-mascara-1994-brrip-720p-x-264-catala-english-per-hal-9000-mecanoscrit.cat/La_mascara_1994_BRrip_720p_x264_catala_english_per_HAL9000_Mecanoscrit.cat_.mp4", dur: 5824 },
+            { titulo: "Solo en casa (1990)", url: "https://archive.org/download/peliculas-1990/Ver%20MI%20Pobre%20Angelito%201%20%281990%29%20Online%20Latino%20HD%20-.mp4", dur: 6174 },
+            { titulo: "Ace Ventura: Un Detective Diferente (1994)", url: "https://archive.org/download/ace-ventura_202403/Ace%20Ventura%201%20-%20Un%20Detective%20Diferente%20%281994%29.ia.mp4", dur: 5161 },
+            { titulo: "Tigre Y Dragón (2000)", url: "https://archive.org/download/tigre-y-dragon-dvdrip-spanish/Tigre%20Y%20Dragon%5BDVDRIP%5D%5BSpanish%5D.mp4", dur: 6912 }
           ]
         },
         {
@@ -174,14 +174,14 @@ export const CANAL_CONFIG: CanalConfig = {
           desde: 12,
           hasta: 19,
           clips: [
-            { titulo: "1 Fast 1 Furious: A todo gas 1 (2001)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/01.-%20A%20TODO%20GAS%201%20%282001%29.ia.mp4", dur: 6154 },
-            { titulo: "2 Fast 2 Furious: A todo gas 2 (2003)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/02.-%20A%20TODO%20GAS%202%20%282003%29%20%E2%9C%94.ia.mp4", dur: 6190 },
-            { titulo: "El cofre de la Muerte (2006)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/2.EL%20COFRE%20DEL%20HOMBRE%20MUERTO%20%282006%29%20%E2%9C%94.ia.mp4", dur: 9039 },
-            { titulo: "Los Juegos del Hambre (2012)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/LOS%20JUEGOS%20DEL%20HAMBRE%201%20%282012%29%20%E2%9C%94.ia.mp4", dur: 8551 },
-            { titulo: "El fugitivo (1993)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/the-fugitive-1993_202409/THE%20FUGITIVE%20%20%281993%29.ia.mp4", dur: 7817 },
-            { titulo: "Lethal Weapon (1987)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/Ver%20Arma%20Letal%201%20%281987%29%20Online%20-%20Cuevana%203%20Peliculas%20Online.ia.mp4", dur: 6577 },
-            { titulo: "Blade (1998)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/blade-1-cazador-de-vampiros-1998-espanol-latino-full-screen/Blade%201%20Cazador%20de%20Vampiros%20%281998%29%20Espa%C3%B1ol%20Latino%20Full%20Screen.mp4", dur: 7213 },
-            { titulo: "Back to the Future Part II (1989)", url: "https://rosmirasanchezacosta-crypto.github.io/Reproductor-de-TV-KikeFlix/?video=https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/REGRESO%20AL%20FUTURO%20II%20%20%281989%29%20%E2%9C%94.ia.mp4", dur: 6479 }
+            { titulo: "1 Fast 1 Furious: A todo gas 1 (2001)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/01.-%20A%20TODO%20GAS%201%20%282001%29.ia.mp4", dur: 6154 },
+            { titulo: "2 Fast 2 Furious: A todo gas 2 (2003)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/02.-%20A%20TODO%20GAS%202%20%282003%29%20%E2%9C%94.ia.mp4", dur: 6190 },
+            { titulo: "El cofre de la Muerte (2006)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/2.EL%20COFRE%20DEL%20HOMBRE%20MUERTO%20%282006%29%20%E2%9C%94.ia.mp4", dur: 9039 },
+            { titulo: "Los Juegos del Hambre (2012)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/LOS%20JUEGOS%20DEL%20HAMBRE%201%20%282012%29%20%E2%9C%94.ia.mp4", dur: 8551 },
+            { titulo: "El fugitivo (1993)", url: "https://archive.org/download/the-fugitive-1993_202409/THE%20FUGITIVE%20%20%281993%29.ia.mp4", dur: 7817 },
+            { titulo: "Lethal Weapon (1987)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/Ver%20Arma%20Letal%201%20%281987%29%20Online%20-%20Cuevana%203%20Peliculas%20Online.ia.mp4", dur: 6577 },
+            { titulo: "Blade (1998)", url: "https://archive.org/download/blade-1-cazador-de-vampiros-1998-espanol-latino-full-screen/Blade%201%20Cazador%20de%20Vampiros%20%281998%29%20Espa%C3%B1ol%20Latino%20Full%20Screen.mp4", dur: 7213 },
+            { titulo: "Back to the Future Part II (1989)", url: "https://archive.org/download/mini-espias-4-los-ladrones-del-tiempo-2011-pelicula-cuevana-3/REGRESO%20AL%20FUTURO%20II%20%20%281989%29%20%E2%9C%94.ia.mp4", dur: 6479 }
           ]
         },
         {
