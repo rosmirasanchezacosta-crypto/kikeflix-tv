@@ -39,9 +39,9 @@ export const CANAL_CONFIG: CanalConfig = {
     cadaClips: 2,
     lista: [
       {
-        titulo: "Promo 50% OFF - KikeFlix VIP",
-        url: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-        dur: 15
+        titulo: "Proximamente",
+        url: "https://github.com/rosmirasanchezacosta-crypto/reproductor-canales-m3u8/raw/refs/heads/main/from%20proximamenteT5_opt.mp4",
+        dur: 300
       },
       {
         titulo: "Planes VIP KikeFlix",
