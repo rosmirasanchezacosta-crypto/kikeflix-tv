@@ -39,14 +39,14 @@ export const CANAL_CONFIG: CanalConfig = {
     cadaClips: 2,
     lista: [
       {
-        titulo: "Proximamente",
+        titulo: "From Proximamente",
         url: "https://github.com/rosmirasanchezacosta-crypto/reproductor-canales-m3u8/raw/refs/heads/main/from%20proximamenteT5_opt.mp4",
         dur: 300
       },
       {
-        titulo: "Planes VIP KikeFlix",
-        url: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-        dur: 15
+        titulo: "Nueva App KikeFlix",
+        url: "https://raw.githubusercontent.com/rosmirasanchezacosta-crypto/reproductor-canales-m3u8/refs/heads/main/negro-batea-app.mp4",
+        dur: 39
       }
     ]
   },
